@@ -144,6 +144,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: rke
+  visiblename: rke
+  version: 1.8.14
+  origversion: null
+  status: newest
+  summary: Extremely simple, lightning fast Kubernetes distribution that runs entirely within containers
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: rke
   visiblename: rke
