@@ -39,7 +39,7 @@ Total: **22,457** lines of code across **125** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,283 · **Forks**: 588 · **Open issues**: 1,527 · **Contributors**: 97
+- **Stars**: 3,283 · **Forks**: 587 · **Open issues**: 1,527 · **Contributors**: 97
 
 ## Totals (cumulative)
 
@@ -49,12 +49,12 @@ Total: **22,457** lines of code across **125** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 74 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 74 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -70,6 +70,17 @@ Total: **22,457** lines of code across **125** files in the top 5 languages.
 | [rke_windows-amd64.exe](https://github.com/rancher/rke/releases/download/v1.8.14/rke_windows-amd64.exe) | 67.3 MiB | `native/win/x64` |
 | [sha256sum.txt](https://github.com/rancher/rke/releases/download/v1.8.14/sha256sum.txt) | 674 B | `other` |
 
+## Distribution status
+
+Reported by **17** distros on [repology.org](https://repology.org/project/rke). **5** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.8.14` | ✅ latest |
+| Nix unstable | `1.8.14` | ✅ latest |
+| Alpine edge | `1.4.3` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.8.14` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for rke lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `rke` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +90,4 @@ Install metadata for rke lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:27:49Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:59:25Z._
