@@ -175,7 +175,7 @@
     - rke-debugsource
   visiblename: rke
   version: 1.8.14
-  origversion: 1.8.14-1.4
+  origversion: 1.8.14-1.5
   status: newest
   summary: Rancher Kubernetes Engine
   licenses:
